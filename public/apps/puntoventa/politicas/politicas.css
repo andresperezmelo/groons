@@ -1,8 +1,8 @@
 :root {
     /* Paleta Principal - Estilo Fintech */
-    --primary: #E8590C;
-    --primary-hover: #C2410C;
-    --primary-soft: #FFF1E8;
+    --primary: #0077B6;
+    --primary-hover: #005F92;
+    --primary-soft: #E3F1F9;
     --accent: #2563eb;
     --dark: #0f172a;
     --dark-muted: #64748b;
@@ -62,7 +62,7 @@ body {
     padding: 0.35rem 0.9rem;
     border-radius: 999px;
     margin-bottom: 1rem;
-    border: 1px solid #FFE0CC;
+    border: 1px solid #CFE8F5;
 }
 
 .hero-header h1 {
@@ -244,7 +244,7 @@ body {
 
 .features-list li.highlight {
     color: #9A3412;
-    background: #FFE0CC;
+    background: #CFE8F5;
     padding: 0.5rem 0.65rem;
     border-radius: var(--radius-sm);
 }
@@ -306,8 +306,8 @@ body {
 }
 
 .price-pill.fixed {
-    background: #FFE0CC;
-    color: #C2410C;
+    background: #CFE8F5;
+    color: #005F92;
     font-size: 0.92rem;
 }
 

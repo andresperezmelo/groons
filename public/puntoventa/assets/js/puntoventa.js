@@ -60,7 +60,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const showPhoto = (index) => {
         current = index;
-        lightboxImg.src = `assets/img/${current}.jpeg`;
+        lightboxImg.src = `assets/img/${current}.jpeg?v=3`;
         lightboxCounter.textContent = `${current} / ${totalPhotos}`;
     };
 

@@ -2,9 +2,9 @@
    RESET & VARIABLES
    ========================================================================== */
 :root {
-    --primary: #E8590C;
-    --primary-hover: #C2410C;
-    --primary-light: #FFF1E8;
+    --primary: #0077B6;
+    --primary-hover: #005F92;
+    --primary-light: #E3F1F9;
     --gold: #d97706;
     --gold-light: #fef3c7;
     --dark: #0f172a;
@@ -22,7 +22,7 @@
     --radius-lg: 24px;
     --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
     --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.08);
-    --shadow-xl: 0 20px 35px -10px rgba(232, 89, 12, 0.25);
+    --shadow-xl: 0 20px 35px -10px rgba(0, 119, 182, 0.25);
     --transition: all 0.25s ease-in-out;
 }
 
@@ -248,7 +248,7 @@ a {
    ========================================================================== */
 .hero {
     padding: 70px 0 60px;
-    background: radial-gradient(circle at top right, rgba(232, 89, 12, 0.08) 0%, transparent 60%);
+    background: radial-gradient(circle at top right, rgba(0, 119, 182, 0.08) 0%, transparent 60%);
 }
 
 .hero-grid {
@@ -466,7 +466,7 @@ a {
 .feature-card:hover {
     transform: translateY(-4px);
     box-shadow: var(--shadow-md);
-    border-color: rgba(232, 89, 12, 0.3);
+    border-color: rgba(0, 119, 182, 0.3);
 }
 
 .icon-box {
@@ -891,7 +891,7 @@ a {
 .total-number {
     font-size: 2.8rem;
     font-weight: 800;
-    color: #FF8A4C;
+    color: #6CC0EA;
 }
 
 .total-number span {
@@ -1212,7 +1212,7 @@ a {
 .module-card:hover {
     transform: translateY(-4px);
     box-shadow: var(--shadow-md);
-    border-color: rgba(232, 89, 12, 0.3);
+    border-color: rgba(0, 119, 182, 0.3);
 }
 
 .module-card h3 {
@@ -1254,7 +1254,7 @@ a {
     padding: 38px;
     border-radius: var(--radius-lg);
     background: var(--primary-light);
-    border: 1px solid rgba(232, 89, 12, 0.2);
+    border: 1px solid rgba(0, 119, 182, 0.2);
     display: flex;
     flex-direction: column;
 }
@@ -1281,7 +1281,7 @@ a {
 
 .spotlight-dark .spotlight-tag {
     background: var(--dark-muted);
-    color: #FF8A4C;
+    color: #6CC0EA;
 }
 
 .spotlight-card h3 {
@@ -1328,13 +1328,13 @@ a {
 }
 
 .spotlight-dark li i {
-    color: #FF8A4C;
+    color: #6CC0EA;
 }
 
 .spotlight-price {
     font-size: 0.88rem;
     padding-top: 16px;
-    border-top: 1px solid rgba(232, 89, 12, 0.2);
+    border-top: 1px solid rgba(0, 119, 182, 0.2);
 }
 
 .spotlight-dark .spotlight-price {
