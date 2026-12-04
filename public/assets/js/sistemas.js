@@ -89,7 +89,7 @@ window.SISTEMAS_GROONS = [
         resumen: 'Cobra préstamos y ventas a crédito',
         descripcion:
             'Diseñado para cobrar préstamos de dinero y ventas a crédito de muebles, electrodomésticos o ' +
-            'celulares: cuotas, mora, rutas, cobro sin conexión, recibos, contratos y portal de clientes.',
+            'celulares: cuotas, mora, rutas, cobro sin conexión, recibos, contratos, ahorros de clientes y portal de clientes.',
         destacados: [],
         plataformas: ['android', 'ios'],
         enlaces: {
